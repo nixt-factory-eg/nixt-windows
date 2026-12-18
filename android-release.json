@@ -1,8 +1,8 @@
 {
-  "version": "1.177.33",
-  "versionCode": 291,
-  "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.33/Nixt-1.177.33.apk",
-  "size": 6966679,
-  "sha256": "d9bef3883736aea216377020a95c227b10a43cbfcd02cd5a331be5321117e5bd",
-  "publishedAt": "2026-12-18T17:13:37Z"
+  "version": "1.177.42",
+  "versionCode": 300,
+  "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.42/Nixt-1.177.42.apk",
+  "size": 6967983,
+  "sha256": "ccde27c314c0cbf7d724bd55670c25443f05d5e19329da0a7ff0d2b6fd9c67cc",
+  "publishedAt": "2026-12-18T19:26:17Z"
 }
