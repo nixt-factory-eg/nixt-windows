@@ -1,9 +1,9 @@
 {
- "version": "1.177.99",
- "versionCode": 357,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.99/Nixt-1.177.99.apk",
- "size": 7472663,
- "sha256": "49f43261fb7485f278a26bafe24230fa9371cef8ecbbafa96c33ba4f92bbb3e6",
- "publishedAt": "2026-12-20T14:06:50Z",
- "notes": "لوحة الموردين وقوائم أسعار المورد بقوا جداول مرتبة (المورد · المشتريات · الرصيد / الصنف · المورد · الفئة · السعر)."
+ "version": "1.178.00",
+ "versionCode": 358,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.00/Nixt-1.178.00.apk",
+ "size": 7473403,
+ "sha256": "7248b9c54500cad59bf540ee9e40289e130a7da2e91fb242fbb7d6e3747b2912",
+ "publishedAt": "2026-12-20T15:07:49Z",
+ "notes": "كتالوج المورد جدول (الصنف · المورد · التكلفة · القائمة · الرصيد) وشاشة المخازن بقت رأس مخزن + جدول أصنافه."
 }
