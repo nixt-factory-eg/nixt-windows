@@ -1,9 +1,9 @@
 {
- "version": "1.178.01",
- "versionCode": 359,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.01/Nixt-1.178.01.apk",
- "size": 7473759,
- "sha256": "07404a098d746f415e436ea3f60e038903599647ebc61b2a24b39732bfc0c459",
- "publishedAt": "2026-12-20T16:08:55Z",
- "notes": "تقارير المبيعات الشهرية والأرباح والخسائر بقوا جداول (شهور · فواتير · أزواج · مبيعات · تغير / مبيعات · تكلفة · صافي)."
+ "version": "1.178.02",
+ "versionCode": 360,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.02/Nixt-1.178.02.apk",
+ "size": 7474167,
+ "sha256": "5900bd7f61c50bfc2885bf721c3ce79c20cd6293bd4d99f75ae6826df8ed5f93",
+ "publishedAt": "2026-12-20T17:09:30Z",
+ "notes": "الملخص اليومي بقى جداول (أعلى الموديلات · حركات اليوم · عليها باقي) بدل الكروت."
 }
