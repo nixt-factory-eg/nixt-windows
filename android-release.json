@@ -1,9 +1,9 @@
 {
- "version": "1.177.91",
- "versionCode": 349,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.91/Nixt-1.177.91.apk",
- "size": 7474827,
- "sha256": "d8e843ba4d849bcbdf61475d854cc1169ba1c94f919bd587dc9e03744c6d26c7",
- "publishedAt": "2026-12-20T11:29:00Z",
- "notes": "تحديث Nixt: إصلاح كشف الحساب (تسويات الفواتير + فوتر متسمّي + كروت متوازنة) والتقادم (خصم الشيكات) + شيل كروت الملخص من هيدرات الأقسام."
+ "version": "1.177.92",
+ "versionCode": 350,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.92/Nixt-1.177.92.apk",
+ "size": 7474671,
+ "sha256": "74405169ec5260b0c62619b816eddfc8e298bc74d65e13e625fce88d9cd92d1b",
+ "publishedAt": "2026-12-20T11:43:00Z",
+ "notes": "فصل كشوف حسابات العملاء عن الموردين + تصليح سطر الشرح تحت الجداول + التاب النشط يبان كامل، ومعاها إصلاحات 1.177.91."
 }
