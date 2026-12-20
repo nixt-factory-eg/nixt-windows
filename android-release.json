@@ -1,9 +1,9 @@
 {
- "version": "1.177.93",
- "versionCode": 351,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.93/Nixt-1.177.93.apk",
- "size": 7475527,
- "sha256": "ffcb2148175d780b4185ab3b91017a3f76774faa0aa583e6ed5c3392937a98c6",
- "publishedAt": "2026-12-20T12:10:00Z",
- "notes": "فئات المشتريات في فواتير الموردين (جلد/نعل/خامات ومستلزمات) + كروت إجمالي كل فئة، ومعاها فصل الكشوف وتصليح سطر الشرح والتاب النشط."
+ "version": "1.177.94",
+ "versionCode": 352,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.94/Nixt-1.177.94.apk",
+ "size": 7469611,
+ "sha256": "589c2a41a70eb87db63eb31d609c30771b2e2ee85506e50b4d5b8a37a3c887dd",
+ "publishedAt": "2026-12-20T12:31:00Z",
+ "notes": "مسحة الكروت: كل الأقسام بقت من غير كروت إحصائية — الأرقام في سطر واحد، والرئيسية بس اللي فيها كروت. ومعاها فصل الكشوف وتصليح سطر الشرح."
 }
