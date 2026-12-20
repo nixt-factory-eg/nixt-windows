@@ -1,9 +1,9 @@
 {
- "version": "1.178.05",
- "versionCode": 363,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.05/Nixt-1.178.05.apk",
- "size": 7483355,
- "sha256": "9e8427d92d9b3783805af0488883c4d737e1a2b86204b1017f5e4296d0b0bc7e",
- "publishedAt": "2026-12-20T20:13:30Z",
- "notes": "مصفوفة المقاسات في البيع والمرتجع (ألوان × مقاسات، إجماليات، لصق من Excel، مسح صف بالضغط المطوّل)."
+ "version": "1.178.06",
+ "versionCode": 364,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.06/Nixt-1.178.06.apk",
+ "size": 7494151,
+ "sha256": "780c5c7309b2531c03bf5d93852652c83b2d81d5aaeaed1506e00233d44d3c07",
+ "publishedAt": "2026-12-20T22:02:30Z",
+ "notes": "نافذة تفاصيل العميل (كارت الحساب): سطر أرقام واحد، أعمار الديون وشريط الائتمان، والحركات بالرصيد الجاري والشيكات والأصناف والمقاسات."
 }
