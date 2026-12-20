@@ -1,9 +1,9 @@
 {
  "version": "1.177.95",
  "versionCode": 353,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.95/Nixt-1.177.95.apk",
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.95/Nixt-1.177.95.3.apk",
  "size": 7470835,
  "sha256": "49ad7d6680709c3d201a17d6cfe90a7f182127e6d4f080400eee75dafeb5597f",
- "publishedAt": "2026-12-20T12:51:00Z",
+ "publishedAt": "2026-12-20T12:53:00Z",
  "notes": "سجلات أندرويد بقت جداول مرتبة (تاريخ · نوع · طرف · بيان · إجمالي) بدل الكروت، مع كلمة الحالة وشرايط ملوّنة. ومسحة الكروت في كل الأقسام."
 }
