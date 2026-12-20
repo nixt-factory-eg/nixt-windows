@@ -1,9 +1,9 @@
 {
- "version": "1.178.02",
- "versionCode": 360,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.02/Nixt-1.178.02.apk",
- "size": 7474167,
- "sha256": "5900bd7f61c50bfc2885bf721c3ce79c20cd6293bd4d99f75ae6826df8ed5f93",
- "publishedAt": "2026-12-20T17:09:30Z",
- "notes": "الملخص اليومي بقى جداول (أعلى الموديلات · حركات اليوم · عليها باقي) بدل الكروت."
+ "version": "1.178.03",
+ "versionCode": 361,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.03/Nixt-1.178.03.apk",
+ "size": 7475003,
+ "sha256": "89a10e43d6432f2839e0a1f535f93012163df8e4929b2276ad4151fa03e74af5",
+ "publishedAt": "2026-12-20T18:15:20Z",
+ "notes": "كارت رصيد دائن بهوية نيكست، وسعر شراء الموديل ظاهر وقابل للتعديل من كارت الموديل (أساس حساب الربح)."
 }
