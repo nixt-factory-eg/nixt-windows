@@ -1,8 +1,9 @@
 {
-  "version": "1.177.78",
-  "versionCode": 336,
-  "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.78/Nixt-1.177.78.apk",
-  "size": 7294335,
-  "sha256": "8c419ad79fce06a98c2c5473113ce17bf8cb69c6810a0a4075c4e7bbd0a1c82a",
-  "publishedAt": "2026-12-19T13:37:54Z"
+ "version": "1.177.87",
+ "versionCode": 345,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.87/Nixt-1.177.87.apk",
+ "size": 7473863,
+ "sha256": "167911b0e8bed98bf974259ff820ef48f982e14c128ac3cb890681fb6ce40aee",
+ "publishedAt": "2026-12-20T06:55:00Z",
+ "notes": "تحديث Nixt: شاشات جديدة (عروض الأسعار، التحصيلات، المرتجعات، فواتير البيع، كروت الموديلات، المعرض) + توحيد الشكل الفاتح لكل الشاشات."
 }
