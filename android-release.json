@@ -1,9 +1,9 @@
 {
- "version": "1.177.95",
- "versionCode": 353,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.95/Nixt-1.177.95.3.apk",
- "size": 7470835,
- "sha256": "49ad7d6680709c3d201a17d6cfe90a7f182127e6d4f080400eee75dafeb5597f",
- "publishedAt": "2026-12-20T12:53:00Z",
- "notes": "سجلات أندرويد بقت جداول مرتبة (تاريخ · نوع · طرف · بيان · إجمالي) بدل الكروت، مع كلمة الحالة وشرايط ملوّنة. ومسحة الكروت في كل الأقسام."
+ "version": "1.177.96",
+ "versionCode": 354,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.96/Nixt-1.177.96.apk",
+ "size": 7471387,
+ "sha256": "21e9e8fe5c9878eef22b382b1da066a1a887ce98a5980ba3064d78b74cb50772",
+ "publishedAt": "2026-12-20T13:09:36Z",
+ "notes": "«عملية جديدة» بقت على قد القسم (مبيعات: تحصيل/بيع/مرتجع بيع — مشتريات: دفع لمورد/شراء/مرتجع شراء)، والسجلات بقت جداول مرتبة."
 }
