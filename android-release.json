@@ -1,9 +1,9 @@
 {
- "version": "1.177.98",
- "versionCode": 356,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.98/Nixt-1.177.98.apk",
- "size": 7472507,
- "sha256": "8167657bca7d1633e9417a030f1a02afeea269b2d28b1199079179c6a59b6803",
- "publishedAt": "2026-12-20T13:47:32Z",
- "notes": "لوحة الخامات ومخزن الجاهز بقوا جداول مرتبة (رأس أعمدة + صفوف مسطرة + شريط حالة)، وحركات الجاهز جدول بالضغط على الصف للحذف."
+ "version": "1.177.99",
+ "versionCode": 357,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.99/Nixt-1.177.99.apk",
+ "size": 7472663,
+ "sha256": "49f43261fb7485f278a26bafe24230fa9371cef8ecbbafa96c33ba4f92bbb3e6",
+ "publishedAt": "2026-12-20T14:06:50Z",
+ "notes": "لوحة الموردين وقوائم أسعار المورد بقوا جداول مرتبة (المورد · المشتريات · الرصيد / الصنف · المورد · الفئة · السعر)."
 }
