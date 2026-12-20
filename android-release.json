@@ -1,9 +1,9 @@
 {
- "version": "1.177.94",
- "versionCode": 352,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.94/Nixt-1.177.94.apk",
- "size": 7469611,
- "sha256": "589c2a41a70eb87db63eb31d609c30771b2e2ee85506e50b4d5b8a37a3c887dd",
- "publishedAt": "2026-12-20T12:31:00Z",
- "notes": "مسحة الكروت: كل الأقسام بقت من غير كروت إحصائية — الأرقام في سطر واحد، والرئيسية بس اللي فيها كروت. ومعاها فصل الكشوف وتصليح سطر الشرح."
+ "version": "1.177.95",
+ "versionCode": 353,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.95/Nixt-1.177.95.apk",
+ "size": 7470835,
+ "sha256": "49ad7d6680709c3d201a17d6cfe90a7f182127e6d4f080400eee75dafeb5597f",
+ "publishedAt": "2026-12-20T12:51:00Z",
+ "notes": "سجلات أندرويد بقت جداول مرتبة (تاريخ · نوع · طرف · بيان · إجمالي) بدل الكروت، مع كلمة الحالة وشرايط ملوّنة. ومسحة الكروت في كل الأقسام."
 }
