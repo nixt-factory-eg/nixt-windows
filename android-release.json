@@ -1,9 +1,9 @@
 {
- "version": "1.178.03",
- "versionCode": 361,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.03/Nixt-1.178.03.apk",
- "size": 7475003,
- "sha256": "89a10e43d6432f2839e0a1f535f93012163df8e4929b2276ad4151fa03e74af5",
- "publishedAt": "2026-12-20T18:15:20Z",
- "notes": "كارت رصيد دائن بهوية نيكست، وسعر شراء الموديل ظاهر وقابل للتعديل من كارت الموديل (أساس حساب الربح)."
+ "version": "1.178.04",
+ "versionCode": 362,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.04/Nixt-1.178.04.apk",
+ "size": 7477063,
+ "sha256": "9462e88fa4901d3f7e957b6fe0631f2e5dc2e23d4be69b72350fa9a6e6f6bf40",
+ "publishedAt": "2026-12-20T19:10:25Z",
+ "notes": "تكافؤ مع ويندوز: تاجات [[nxcatb]]/[[nxcatc]] في ملاحظة الإذن، QR الإذن بنفس المحتوى، عمود باكو في إذن الجلد، ومحتوى الوحدة/الإجمالي الفعلي في إذن الخامات."
 }
