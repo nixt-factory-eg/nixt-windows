@@ -1,9 +1,9 @@
 {
- "version": "1.177.96",
- "versionCode": 354,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.96/Nixt-1.177.96.apk",
- "size": 7471387,
- "sha256": "21e9e8fe5c9878eef22b382b1da066a1a887ce98a5980ba3064d78b74cb50772",
- "publishedAt": "2026-12-20T13:09:36Z",
- "notes": "«عملية جديدة» بقت على قد القسم (مبيعات: تحصيل/بيع/مرتجع بيع — مشتريات: دفع لمورد/شراء/مرتجع شراء)، والسجلات بقت جداول مرتبة."
+ "version": "1.177.97",
+ "versionCode": 355,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.177.97/Nixt-1.177.97.apk",
+ "size": 7472031,
+ "sha256": "c74145b1699d2b360ce932d051200e427df56918be6fef05e5c69f24e2636361",
+ "publishedAt": "2026-12-20T13:27:32Z",
+ "notes": "سجل المرتجعات بقى جدول مرتب (تاريخ · نوع · طرف · بيان · إجمالي) وزرار الإلغاء بهوية نيكست."
 }
