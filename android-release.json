@@ -1,9 +1,9 @@
 {
- "version": "1.178.06",
- "versionCode": 364,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.06/Nixt-1.178.06.apk",
- "size": 7494151,
- "sha256": "780c5c7309b2531c03bf5d93852652c83b2d81d5aaeaed1506e00233d44d3c07",
- "publishedAt": "2026-12-20T22:02:30Z",
- "notes": "نافذة تفاصيل العميل (كارت الحساب): سطر أرقام واحد، أعمار الديون وشريط الائتمان، والحركات بالرصيد الجاري والشيكات والأصناف والمقاسات."
+ "version": "1.178.07",
+ "versionCode": 365,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.07/Nixt-1.178.07.apk",
+ "size": 7502155,
+ "sha256": "a3cf0c6af7054071fc9e137686a1c82a2afe1e7fb4816988951a47317b7ff808",
+ "publishedAt": "2026-12-21T02:20:50Z",
+ "notes": "قسم الإعدادات الجديد: 9 أقسام برأس أيقونة وشيب حالة، لوحة «محتاج انتباهك» بأرقام محسوبة، ومعاينات حيّة (رقم المستند الجاي، تذييل الفاتورة، سعر الجملة، تنبيه الأرصدة)."
 }
