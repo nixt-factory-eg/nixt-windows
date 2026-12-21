@@ -1,9 +1,9 @@
 {
- "version": "1.178.07",
- "versionCode": 365,
- "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.07/Nixt-1.178.07.apk",
- "size": 7502155,
- "sha256": "a3cf0c6af7054071fc9e137686a1c82a2afe1e7fb4816988951a47317b7ff808",
- "publishedAt": "2026-12-21T02:20:50Z",
- "notes": "قسم الإعدادات الجديد: 9 أقسام برأس أيقونة وشيب حالة، لوحة «محتاج انتباهك» بأرقام محسوبة، ومعاينات حيّة (رقم المستند الجاي، تذييل الفاتورة، سعر الجملة، تنبيه الأرصدة)."
+ "version": "1.178.08",
+ "versionCode": 366,
+ "apkUrl": "https://github.com/nixt-factory-eg/nixt-windows/releases/download/android-1.178.08/Nixt-1.178.08.apk",
+ "size": 7503775,
+ "sha256": "29a63abbab3a54f3d349d62bdd18c44bbae56b0cc49e5578a5bebce18237c5cc",
+ "publishedAt": "2026-12-21T03:13:35Z",
+ "notes": "بحث فوق قسم الإعدادات: اسم القسم أو كلمة زي «طابعة» أو «نسخ» أو «قفل» وينقلك للقسم على طول."
 }
